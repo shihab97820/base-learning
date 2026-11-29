@@ -1,11 +1,11 @@
-# Crypto Update: November 28, 2026 (Saturday)
+# Crypto Update: November 29, 2026 (Sunday)
 
-**Prices:** Bitcoin slipped to about $59,800 (-1.1% over 24h) early Saturday, with a 24h range of roughly $58,729 to $62,139; one site showed it near $59,675 (-3.3%). Ethereum was near $1,667 (-1.2%), ranging about $1,632 to $1,752. Bitcoin is down about 26% over 30 days.
+**Prices:** Bitcoin is hovering around $59,200-$59,300 (about -0.9% to -1.1% over 24h), with an intraday low near $58,934 and a trading range of roughly $58,935 to $60,266 on Nov 28. It is down about 27% over 30 days. Ethereum sits near $1,642-$1,646 (-1.2% to -1.5%).
 
-**Why it moved:** Roughly $6.8-7 billion of Bitcoin options expired on Friday, and thin Thanksgiving-week liquidity made the swings bigger. Record US spot ETF outflows weighed on sentiment, and the market is still in a risk-off mood. One site reported about $228 million of leveraged positions liquidated within a single hour; another counted roughly $126M of shorts and $69M of longs over 24h.
+**Why it moved:** Heavy spot ETF outflows, thin holiday-weekend liquidity and long liquidations kept the pressure on. Over $407M was liquidated on Nov 28, about 77% of it longs, the third straight day above $400M. Hot October CPI has also pushed up expectations of a December Fed rate hike.
 
-**ETFs & sentiment:** US spot Bitcoin ETFs lost $453M on Nov 25, the seventh straight outflow day, putting November at about -$5.39B, a record. Fear & Greed is 12 (extreme fear). Nov 27 ETF figures are due Monday.
+**ETFs & sentiment:** US spot Bitcoin ETFs saw a record $5.39B of net outflows in November, including $453M on Nov 26. The Fear & Greed Index is 10-11 (extreme fear), and Bitcoin's 14-day RSI is oversold at about 26.
 
-**What to watch:** Bitcoin resistance sits near $61,400 and then $62,000-64,000. Support is around $58,500, then $55,000. Ethereum support is near $1,660. Also ahead: MSCI's removal of Strategy after the Nov 30 close, the FOMC meeting on Dec 8-9, and a Fed blackout period until Dec 10.
+**What to watch:** Bitcoin support is near $57,873, then $55,000; resistance is near $63,697. Monday brings Strategy's removal from MSCI indexes and the weekly ETF flow tally. After that: jobs report Dec 4, FOMC Dec 8-9, and the Fed blackout until Dec 10.
 
-*Source: AI-written crypto briefing (elixirevo/agentic-blog, Nov 28, 2026), cross-checked with Analytics Insight, TokenPost and Coinotag. Prices differ slightly between sites, and this is not investment advice.*
+*Source: elixirevo/agentic-blog crypto briefing (Nov 29, 2026), cross-checked with Analytics Insight and Coinotag. Prices differ slightly between sites, and this is not investment advice.*
