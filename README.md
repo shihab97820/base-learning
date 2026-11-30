@@ -1,11 +1,11 @@
-# Crypto Update: November 29, 2026 (Sunday)
+# Crypto Update: November 30, 2026 (Monday)
 
-**Prices:** Bitcoin is hovering around $59,200-$59,300 (about -0.9% to -1.1% over 24h), with an intraday low near $58,934 and a trading range of roughly $58,935 to $60,266 on Nov 28. It is down about 27% over 30 days. Ethereum sits near $1,642-$1,646 (-1.2% to -1.5%).
+**Prices:** Bitcoin is trading around $60,000-$60,400 (about +1.1% to +1.8% over 24h) and Ethereum around $1,656-$1,667 (about +0.6% to +1.3%). Bitcoin briefly dipped under $59,000 early in the day and failed to hold above $60,000; its Nov 29 range was roughly $58,237 to $61,000. November is on track to be Bitcoin's worst month since June 2022, with a drop of more than 23%.
 
-**Why it moved:** Heavy spot ETF outflows, thin holiday-weekend liquidity and long liquidations kept the pressure on. Over $407M was liquidated on Nov 28, about 77% of it longs, the third straight day above $400M. Hot October CPI has also pushed up expectations of a December Fed rate hike.
+**Why it moved:** Weekend weakness came from the Trump-linked WLFI token falling sharply and its USD1 stablecoin briefly depegging to about $0.94 before recovering to roughly $0.997. Continued ETF selling and expectations of a 25bp Fed hike in December (odds reported above 90%) added pressure. The reports I read gave no liquidation figures.
 
-**ETFs & sentiment:** US spot Bitcoin ETFs saw a record $5.39B of net outflows in November, including $453M on Nov 26. The Fear & Greed Index is 10-11 (extreme fear), and Bitcoin's 14-day RSI is oversold at about 26.
+**ETFs & sentiment:** US spot Bitcoin ETFs recorded a record November net outflow of about $5.78B, with eight straight sessions of outflows; spot Ether ETFs lost about $287M last week. The Fear & Greed Index is reported at 11-19, still in fear territory.
 
-**What to watch:** Bitcoin support is near $57,873, then $55,000; resistance is near $63,697. Monday brings Strategy's removal from MSCI indexes and the weekly ETF flow tally. After that: jobs report Dec 4, FOMC Dec 8-9, and the Fed blackout until Dec 10.
+**What to watch:** Bitcoin needs a daily close above $60,000-$62,000 to ease the pressure; support sits around $58,500-$57,000, then about $55,100 (the Nov 21 low). Today MSCI removes Strategy from its indexes at the US close. Next: ISM data Dec 1, jobs report Dec 4, FOMC Dec 9, CPI Dec 10.
 
-*Source: elixirevo/agentic-blog crypto briefing (Nov 29, 2026), cross-checked with Analytics Insight and Coinotag. Prices differ slightly between sites, and this is not investment advice.*
+*Source: KuCoin Crypto Daily Market Report (Nov 30, 2026), cross-checked with a GitHub crypto briefing of the same date. Prices differ slightly between sites, and this is not investment advice.*
