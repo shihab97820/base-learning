@@ -1,11 +1,11 @@
-# Crypto Update: December 1, 2026 (Tuesday)
+# Crypto Update: December 2, 2026 (Wednesday)
 
-**Prices:** Bitcoin is trading around $60,500, up nearly 1% over 24h, after a dip to about $57,800 earlier in the session. Market cap is roughly $1.22T on about $32.6B of 24h volume. I did not find a reliable Ethereum price or 24h change in the reports I read today.
+**Prices:** Bitcoin is trading just under $60,000 (about $59.7K–$59.9K depending on the source, roughly flat to -0.6% over 24h). Ethereum is near $1,663 (-0.1%). BTC bounced from about $58,000 to above $61,200 earlier before sliding back.
 
-**Why it moved:** Bitcoin bounced back above $60,000 after its worst November since 2018 (down about 23%, the weakest month since June 2022). Supply held at a loss hit its highest level since December 2018, and some analysts expect a short squeeze to drive a reversal. About $356M was liquidated over 24h across 117,000+ traders: roughly $205M shorts and $152M longs (Bitcoin about $129M, Ethereum about $50M). Thin holiday liquidity could still amplify moves.
+**Why it moved:** The rebound ran out of steam because there is still no sustained buying. Strong U.S. manufacturing and jobs data pushed the dollar and Treasury yields higher, and oil jumped almost 5% on Strait of Hormuz tensions. Stock-market jitters (Nasdaq futures down ~1% as the AI rally stalled amid Nvidia scrutiny) added to the caution. About $384M was liquidated in 24h: $265M shorts and $119M longs.
 
-**ETFs & sentiment:** US spot Bitcoin ETFs saw about $423M of net outflows on Nov 30, the ninth straight session of outflows, with IBIT making up most of it. November outflows were a record, around $6.2B. A Fear & Greed reading for today was not confirmed in the reports I read.
+**ETFs & sentiment:** U.S. spot Bitcoin ETFs saw about $5.78B of net outflows in November through Friday, a fifth straight week of withdrawals. The Fear & Greed Index reads 12, which is extreme fear and unchanged from the day before.
 
-**What to watch:** Resistance sits near $62,000 (a close above about $62,200 is cited as first confirmation), then $65,000 and $70,000. Support is around $57,800; a break could retest the November lows near $55,000. Short liquidation clusters sit around $60,500-$61,000.
+**What to watch:** Support sits at $59,000–$60,000, and bulls need to reclaim and hold $60,000. Today brings U.S. ADP jobs data; Dec 3 has ISM Services and a Jensen Huang Senate hearing; Dec 4 has nonfarm payrolls and a Trump speech.
 
-*Source: crypto.news report (via finwire.io and Daily Star, Dec 1, 2026), with a range check from CoinOtag. Prices differ slightly between sites, and this is not investment advice.*
+*Source: KuCoin Daily Market Report (Dec 2, 2026) and FinScans/CoinDesk for ETF flows. Prices differ slightly between sites, and this is not investment advice.*
