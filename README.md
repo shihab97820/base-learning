@@ -1,11 +1,11 @@
-# Crypto Update: December 3, 2026 (Thursday)
+# Crypto Update: December 4, 2026 (Friday)
 
-**Prices:** Bitcoin slipped under $58,000 during Asian trading and sat around $56,900–$57,000 by morning, down roughly 5% over 24h (it was about $58,900 at midnight UTC). Ethereum is near $1,583–$1,600, also down about 5%. Total market cap is about $2.04T.
+**Prices:** Bitcoin crashed to a two-year low, dropping from about $60,180 to roughly $50,800 intraday (about 14%) and trading near $51,400–$52,800, down roughly 10–12% over 24h. Ethereum is around $1,545–$1,615, down about 2–4%. Total market cap is about $1.87T.
 
-**Why it moved:** BTC kept failing to hold $60,000 and then broke lower. ADP payrolls came in at 76K versus 80K expected, with October revised down, while chip stocks fell after Nvidia's three-day run ended and export reviews raised worries about AI supply chains. A stronger dollar, 10-year yields above 5%, oil prices and Strait of Hormuz tensions added pressure, with traders pricing in rate hikes. About $331M was liquidated across crypto derivatives in 24h, including roughly $114M in BTC and $79M in ETH. A Bitcoin 50-day/200-day "death cross" is also looming.
+**Why it moved:** Panic selling followed post-quantum cryptography warnings from the NSA and several large tech firms, which the market spun into a "AI is breaking cryptography" story. Analysts say current Bitcoin and Ethereum signature and hashing schemes are not affected, and Galaxy Research described a batch of old-wallet BTC moves (~1,600 BTC) as security migrations, not sales. Investors also rushed into gold and silver. Roughly $3.6B was liquidated across derivatives in 24h, about $2.24B of it BTC and $711M ETH. Quantum-resistant tokens such as QRL, STRK and ZEC bounced sharply.
 
-**ETFs & sentiment:** I found no ETF flow figures for today. The Fear & Greed Index is at 13 (yesterday 12), which is extreme fear.
+**ETFs & sentiment:** I found no ETF flow figures dated today. The Fear & Greed Index is at 6 (yesterday 13), deep in extreme fear.
 
-**What to watch:** Former support at $58,900–$59,000 and resistance at $60,000 are the levels to track. Today brings the U.S. ISM services index, jobless claims and Jensen Huang's Senate hearing. Tomorrow has November nonfarm payrolls and a Trump speech.
+**What to watch:** Support sits at $51,000–$52,000 and resistance at $53,500–$54,000. Today brings the November nonfarm payrolls report and a Trump speech at the Reagan National Defense Forum. Bitcoin developers are expected to float a post-quantum signature proposal around January.
 
-*Source: KuCoin Daily Market Report (Dec 3, 2026), plus CoinCodex and KuCoin flash news for prices and liquidations. Prices differ slightly between sites, and this is not investment advice.*
+*Source: KuCoin Daily Market Report (Dec 4, 2026), with CoinCodex and KuCoin flash liquidation data. Prices differ slightly between sites, and this is not investment advice.*
