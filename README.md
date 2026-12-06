@@ -1,11 +1,11 @@
-# Crypto Update: December 4, 2026 (Friday)
+# Crypto Update: December 6, 2026 (Sunday)
 
-**Prices:** Bitcoin crashed to a two-year low, dropping from about $60,180 to roughly $50,800 intraday (about 14%) and trading near $51,400–$52,800, down roughly 10–12% over 24h. Ethereum is around $1,545–$1,615, down about 2–4%. Total market cap is about $1.87T.
+**Prices:** Bitcoin is trading near $44,000 (about -1.2% in 24h per CoinGecko), after dipping to roughly $40,800 on Dec 5, its lowest level since January 2024. Ethereum is near $1,388 (about -1.2%). Bitcoin is down about two-thirds from its October 2025 peak above $126,000.
 
-**Why it moved:** Panic selling followed post-quantum cryptography warnings from the NSA and several large tech firms, which the market spun into a "AI is breaking cryptography" story. Analysts say current Bitcoin and Ethereum signature and hashing schemes are not affected, and Galaxy Research described a batch of old-wallet BTC moves (~1,600 BTC) as security migrations, not sales. Investors also rushed into gold and silver. Roughly $3.6B was liquidated across derivatives in 24h, about $2.24B of it BTC and $711M ETH. Quantum-resistant tokens such as QRL, STRK and ZEC bounced sharply.
+**Why it moved:** Fear around post-quantum cryptography, sparked by an NSA advisory on Dec 2 and talk of AI exposing weaknesses in current encryption, kept pressure on risk appetite. Officials said there is no immediate, widespread threat, and no practical attack on Bitcoin has been shown. A large wave of forced selling followed: about $4.3B was liquidated in 24h (mostly longs), including roughly $2.5B in BTC and $770M in ETH. Liquidations slowed sharply by Saturday morning, and a long-dormant whale also moved over 9,000 BTC.
 
-**ETFs & sentiment:** I found no ETF flow figures dated today. The Fear & Greed Index is at 6 (yesterday 13), deep in extreme fear.
+**ETFs & sentiment:** US spot Bitcoin ETFs saw about $536M of outflows on Friday and $716M on Thursday. One trader post put the Fear & Greed Index at 2, an extreme-fear reading, with RSI deeply oversold.
 
-**What to watch:** Support sits at $51,000–$52,000 and resistance at $53,500–$54,000. Today brings the November nonfarm payrolls report and a Trump speech at the Reagan National Defense Forum. Bitcoin developers are expected to float a post-quantum signature proposal around January.
+**What to watch:** Support sits at $40,000, then $38,000; reclaiming $45,000 would be the first sign of stabilization. Upcoming: FOMC rate decision on Wed Dec 9 (19:00 UTC) and US CPI on Thu Dec 10 (13:30 UTC).
 
-*Source: KuCoin Daily Market Report (Dec 4, 2026), with CoinCodex and KuCoin flash liquidation data. Prices differ slightly between sites, and this is not investment advice.*
+*Sources: MarketAlleys Daily Brief (Dec 6, 2026), Bitcoin.com News (Dec 5, 2026) and an OKX Orbit post. Prices differ slightly between sites, and this is not investment advice.*
