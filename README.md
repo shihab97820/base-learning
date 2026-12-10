@@ -1,11 +1,11 @@
-# Crypto Update: December 9, 2026 (Wednesday)
+# Crypto Update: December 10, 2026 (Thursday)
 
-**Prices:** Bitcoin is trading near $47,300–$47,400, up about 0.9% over 24h, with an intraday range of roughly $46,860 to $47,690. Ethereum is around $1,431, up about 1.7%. Total market cap is about $1.81 trillion. Over the weekend Bitcoin briefly dipped to about $40,950 (a nearly three-year low) before recovering.
+**Prices:** Bitcoin is trading around $48,700–$50,400 depending on the site, up roughly 2–6.5% over 24h, with a daily range of about $46,200–$46,850 to $51,000–$51,100. Ethereum is near $1,510, up about 5.7%. Bitcoin is still about 19% above its Dec 5 low of roughly $40,800.
 
-**Why it moved:** The market is stabilizing after a rough start to December, with Bitcoin churning in a narrow band below $50K for over a week. Much of the early-month panic came from security worries (government warnings about quantum-era cryptography), steady ETF withdrawals, and corporate treasury holders selling to cut debt. Reassurances from AI labs helped calm nerves, and altcoins such as ENA, BSV and XMR posted gains. Traders are also cautious ahead of the Fed decision. I found no reliable liquidation figures for today.
+**Why it moved:** Bitcoin rallied sharply into the Fed meeting, then gave back a good part of the gain after the Fed raised rates by 25 bp to 4.00%–4.25% (12-0 vote) and its projections pointed to more hikes in 2027. Higher real yields and a firmer dollar weighed on risk assets, and BTC slipped back under $50,000 and failed to hold $51,000. More than $471M in leveraged positions were liquidated around the decision.
 
-**ETFs & sentiment:** US spot Bitcoin ETFs saw about $767M of net outflows on Dec 7 (Reuters noted roughly $900M pulled since Thursday and about $7B over the past month). The Fear & Greed Index is at 5, still extreme fear.
+**ETFs & sentiment:** US spot Bitcoin ETFs took in about $418M on Dec 8, the biggest daily inflow since Oct 21, after roughly $7.8B of outflows over the prior six weeks. The Fear & Greed Index is at 5 (extreme fear), unchanged.
 
-**What to watch:** Support near $46,300, then $45,000 and the $43,800–$44,500 zone. Resistance at $47,700–$48,200, then $50,000. The big event is the Fed's FOMC decision (concluding Dec 9 US time, Dec 10 in Bangladesh), where a 25 bp rate hike to 4.00%–4.25% is widely expected.
+**What to watch:** Resistance at $50,000, then $51,000; support around $49,000–$49,200, then the $46,200–$46,850 low. Key events are US November inflation data today, Goolsbee's speech on Dec 11, and Cook and Waller on Dec 12, plus daily ETF flows.
 
-*Source: Analytics Insight crypto prices report (Dec 9, 2026), cross-checked with Sunday Guardian and COINOTAG. Prices differ slightly between sites, and this is not investment advice.*
+*Source: KuCoin Crypto Daily Market Report (Dec 10, 2026), cross-checked with Univest. Prices differ slightly between sites, and this is not investment advice.*
