@@ -1,11 +1,11 @@
-# Crypto Update: December 10, 2026 (Thursday)
+# Crypto Update: December 11, 2026 (Friday)
 
-**Prices:** Bitcoin is trading around $48,700–$50,400 depending on the site, up roughly 2–6.5% over 24h, with a daily range of about $46,200–$46,850 to $51,000–$51,100. Ethereum is near $1,510, up about 5.7%. Bitcoin is still about 19% above its Dec 5 low of roughly $40,800.
+**Prices:** Bitcoin is near $46,900, down about 3.6–7% over 24h depending on the source. Ethereum is around $1,450, down roughly 4%.
 
-**Why it moved:** Bitcoin rallied sharply into the Fed meeting, then gave back a good part of the gain after the Fed raised rates by 25 bp to 4.00%–4.25% (12-0 vote) and its projections pointed to more hikes in 2027. Higher real yields and a firmer dollar weighed on risk assets, and BTC slipped back under $50,000 and failed to hold $51,000. More than $471M in leveraged positions were liquidated around the decision.
+**Why it moved:** US core inflation came in at a 14-month high for November, which raised bets that the Fed will stay tight or hike again. US stocks fell about 3%, and crypto-linked shares dropped too (MSTR about -8%, Coinbase about -6%). After Bitcoin failed to hold above $51,000, sellers took control and pushed it through key levels. Today's report did not give liquidation totals.
 
-**ETFs & sentiment:** US spot Bitcoin ETFs took in about $418M on Dec 8, the biggest daily inflow since Oct 21, after roughly $7.8B of outflows over the prior six weeks. The Fear & Greed Index is at 5 (extreme fear), unchanged.
+**ETFs & sentiment:** No ETF flow figures were available in today's report. The Fear & Greed Index sits at 5 (extreme fear).
 
-**What to watch:** Resistance at $50,000, then $51,000; support around $49,000–$49,200, then the $46,200–$46,850 low. Key events are US November inflation data today, Goolsbee's speech on Dec 11, and Cook and Waller on Dec 12, plus daily ETF flows.
+**What to watch:** Resistance is at $47,800–$48,000, and Bitcoin needs to reclaim $48,000 on strong volume for a rebound to count. Support is at $46,800–$47,000. Events: Goolsbee speaks today, Cook and Waller speak on Dec 12, and several token unlocks (RAIN, M, UB) land on Dec 12–13.
 
-*Source: KuCoin Crypto Daily Market Report (Dec 10, 2026), cross-checked with Univest. Prices differ slightly between sites, and this is not investment advice.*
+*Source: KuCoin Crypto Daily Market Report (Dec 11, 2026). Prices differ slightly between sites, and this is not investment advice.*
