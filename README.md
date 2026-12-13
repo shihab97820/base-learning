@@ -1,11 +1,11 @@
-# Crypto Update: December 12, 2026 (Saturday)
+# Crypto Update: December 13, 2026 (Sunday)
 
-**Prices:** Bitcoin is trading around $47,200–$47,500, roughly flat to up about 2% over 24h depending on the site (it closed near $46,900 on Dec 11). Ethereum is near $1,450–$1,460, between -0.8% and +1.5% on the day. Daily lows and highs were not given in the reports.
+**Prices:** Bitcoin is trading around $47,900–$48,600, up about 2% over 24h (CoinCodex: $48,437, +2.04%). Ethereum is near $1,487–$1,491, up about 2%. Total crypto market cap is about $1.73T and BTC dominance is about 56.3%. Daily lows and highs were not reported.
 
-**Why it moved:** Moves were small and mixed. Ledger confirmed a flaw in older Bitcoin app versions affecting Taproot accounts (about 1,211 BTC exposed), miner revenue is under pressure with hashprice far below 2022 bear-market lows, and a quantum-related worry led TD Cowen to cut its 2027 BTC target by about 35% to roughly $104,000. About $10 billion of bitcoin longs were liquidated across Q4; no 24h liquidation figure was reported.
+**Why it moved:** A modest bounce on thin weekend trading: volume fell about 44% and Binance BTC volume on Dec 12 was only about a third of its 20-day average. About 93% of coins gained, led by Kaia (+14%) and Monad (+11%). The backdrop is still heavy: BTC is down about 33% over 30 days and roughly 62% below its October 2025 high, with a hawkish Fed outlook (median end-2027 rate projection raised to 4.6%) and US inflation at 3.7%. No liquidation figures were reported.
 
-**ETFs & sentiment:** No ETF flow data was available. Goldman Sachs dropped its planned Bitcoin Premium Income ETF. No Fear & Greed reading was given today; Bitcoin's RSI is about 30 (oversold) and its trend is classed as bearish, well below the 50-day average near $66,400.
+**ETFs & sentiment:** Spot Bitcoin ETFs saw about $41M of outflows, ending a three-day inflow streak. No Fear & Greed reading was available today.
 
-**What to watch:** No support/resistance levels were given today. Next week: ECB decision (Thursday), US PPI, retail sales and flash PMIs, plus token unlocks (STRK, CRO, ARB and others).
+**What to watch:** Support near $40,800 (held on Dec 5) and resistance near $51,100 (the Dec 10 rally high); a daily close above it would open the way toward about $57,800. No specific scheduled events were reported for today.
 
-*Source: CoinCodex Daily Market Update and The Block Daily (Dec 12, 2026), plus MarketAlleys. Prices differ slightly between sites, and this is not investment advice.*
+*Source: CoinCodex Daily Market Update and Altcoin Buzz (both Dec 13, 2026). Prices differ slightly between sites, and this is not investment advice.*
