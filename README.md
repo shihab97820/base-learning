@@ -1,11 +1,11 @@
-# Crypto Update: December 13, 2026 (Sunday)
+# Crypto Update: December 14, 2026 (Monday)
 
-**Prices:** Bitcoin is trading around $47,900–$48,600, up about 2% over 24h (CoinCodex: $48,437, +2.04%). Ethereum is near $1,487–$1,491, up about 2%. Total crypto market cap is about $1.73T and BTC dominance is about 56.3%. Daily lows and highs were not reported.
+**Prices:** Bitcoin is around $47,500, down about 2% over 24h (CoinCodex: $47,480, -1.99%; other sites show roughly -0.9% to -1.4%). Ethereum is near $1,478, roughly flat to slightly lower (-0.64% on CoinCodex). On Phemex, BTC's 24h range was about $47,137 to $48,745. Total crypto market cap is about $1.72T–$1.79T.
 
-**Why it moved:** A modest bounce on thin weekend trading: volume fell about 44% and Binance BTC volume on Dec 12 was only about a third of its 20-day average. About 93% of coins gained, led by Kaia (+14%) and Monad (+11%). The backdrop is still heavy: BTC is down about 33% over 30 days and roughly 62% below its October 2025 high, with a hawkish Fed outlook (median end-2027 rate projection raised to 4.6%) and US inflation at 3.7%. No liquidation figures were reported.
+**Why it moved:** Bitcoin is giving back part of last week's bounce as selling pressure and weak sentiment weigh on the market, while some altcoins stand out (Pi Network about +19%, Conflux +8%). BTC is still well under its Dec 9 high of about $51,100. No single cause was confirmed by the sources, and no liquidation figures were reported.
 
-**ETFs & sentiment:** Spot Bitcoin ETFs saw about $41M of outflows, ending a three-day inflow streak. No Fear & Greed reading was available today.
+**ETFs & sentiment:** US spot Bitcoin ETFs saw roughly $197M of outflows on Dec 11 (mostly FBTC and IBIT), though Dec 7–11 combined was still about +$571M net inflows. The Fear & Greed Index reads 6, which is Extreme Fear.
 
-**What to watch:** Support near $40,800 (held on Dec 5) and resistance near $51,100 (the Dec 10 rally high); a daily close above it would open the way toward about $57,800. No specific scheduled events were reported for today.
+**What to watch:** Support near $47,100, then about $45,700; resistance near $48,700, then $49,000 and about $51,100. This week brings US producer inflation data (Tuesday) and rate decisions from the Bank of England, ECB and Bank of Japan.
 
-*Source: CoinCodex Daily Market Update and Altcoin Buzz (both Dec 13, 2026). Prices differ slightly between sites, and this is not investment advice.*
+*Source: CoinCodex Daily Market Update, Analytics Insight and Phemex (all Dec 14, 2026). Prices differ slightly between sites, and this is not investment advice.*
