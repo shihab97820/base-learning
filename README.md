@@ -1,11 +1,11 @@
-# Crypto Update: December 15, 2026 (Tuesday)
+# Crypto Update: December 16, 2026 (Wednesday)
 
-**Prices:** Bitcoin is trading around $44,400, down roughly 6% over 24h (CoinCodex: $44,444, -6.37%; KuCoin shows about -4% to -6%), with a session low near $44,545 on Hyperliquid. Ethereum is near $1,374, down about 7%. Total crypto market cap is about $1.66T.
+**Prices:** Bitcoin is changing hands around $44,800 (roughly flat to slightly lower over 24h, depending on the site), after swinging from about $46,800 down to a low near $43,700 and bouncing above $45,800. Ethereum sits near $1,400, also little changed on the day.
 
-**Why it moved:** The slide followed a risk-off day in markets: a US equity sell-off (chip stocks down over 3%), worries about rising AI infrastructure financing costs, hawkish central-bank expectations and a firmer dollar. Reports also point to ETF outflows and nervousness over a US advisory on quantum-safe security. Longs were hit hard, with at least $151M liquidated on Hyperliquid as BTC lost $46,000 and then $45,000.
+**Why it moved:** Sticky inflation after the latest PPI print kept rate-hike expectations alive, with Fed officials hinting at more tightening. The 10-year Treasury yield hit a fresh intraday high, the dollar stayed strong and chip stocks sold off, all of which weighed on risk assets. Strategy (MSTR) also drew attention, as its unrealized Bitcoin losses now exceed its market value. No liquidation figures were given in the reports I read.
 
-**ETFs & sentiment:** US spot Bitcoin ETFs took in about $571M for the week ended Dec 11, but about $238M left on Dec 11–12, with more redemptions reported Dec 14. The Fear & Greed Index sits at 5, Extreme Fear.
+**ETFs & sentiment:** US spot Bitcoin ETFs saw about $250.8M of net outflows on Dec 15, following roughly $289M the day before. The Fear & Greed Index reads 6, still Extreme Fear (it was 5 a day earlier).
 
-**What to watch:** Support near $45,000 has broken; resistance sits around $46,000, then about $48,600. Today brings US PPI data and Oracle earnings, retail sales on Dec 16, ECB and Bank of England decisions on Dec 17, and the Bank of Japan on Dec 18.
+**What to watch:** Support is near $44,000; resistance is around $45,200-$45,800, and $50,000 looks hard to reclaim for now. Today brings US retail sales, then the ECB and Bank of England decisions on Dec 17 and the Bank of Japan plus Micron earnings on Dec 18.
 
-*Source: CoinCodex Daily Market Update, KuCoin Crypto Daily Market Report and CryptoTimes (all Dec 15, 2026). Prices differ slightly between sites, and this is not investment advice.*
+*Source: KuCoin Crypto Daily Market Report and CryptoTimes (both Dec 16, 2026). Prices differ slightly between sites, and this is not investment advice.*
