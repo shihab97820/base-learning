@@ -1,11 +1,11 @@
-# Crypto Update: December 16, 2026 (Wednesday)
+# Crypto Update: December 17, 2026 (Thursday)
 
-**Prices:** Bitcoin is changing hands around $44,800 (roughly flat to slightly lower over 24h, depending on the site), after swinging from about $46,800 down to a low near $43,700 and bouncing above $45,800. Ethereum sits near $1,400, also little changed on the day.
+**Prices:** Bitcoin is trading around $44,900 (about +0.3% on the ticker; a UTC-midnight snapshot showed roughly -0.6%). Overnight it dipped from near $45,800 to about $42,600 before bouncing back toward $45,000. Ethereum sits near $1,395 (about -0.2%; roughly -1.5% on the midnight snapshot).
 
-**Why it moved:** Sticky inflation after the latest PPI print kept rate-hike expectations alive, with Fed officials hinting at more tightening. The 10-year Treasury yield hit a fresh intraday high, the dollar stayed strong and chip stocks sold off, all of which weighed on risk assets. Strategy (MSTR) also drew attention, as its unrealized Bitcoin losses now exceed its market value. No liquidation figures were given in the reports I read.
+**Why it moved:** Fed officials keep stressing inflation risks, which pushed Treasury yields higher, and rate-hike bets are weighing on risk assets. Chip stocks led a US equity rebound that helped crypto bounce, while oil-tanker attacks in the Middle East sent Brent up more than 4% at one point. Tuesday's sell-off had already wiped out over $700M in leveraged positions (about 90% longs, per CoinGlass via Benzinga).
 
-**ETFs & sentiment:** US spot Bitcoin ETFs saw about $250.8M of net outflows on Dec 15, following roughly $289M the day before. The Fear & Greed Index reads 6, still Extreme Fear (it was 5 a day earlier).
+**ETFs & sentiment:** US spot Bitcoin ETFs saw roughly $778M of net outflows over the four sessions through Tuesday (Farside via Benzinga). Fear & Greed reads 8, still Extreme Fear (it was 6 the day before).
 
-**What to watch:** Support is near $44,000; resistance is around $45,200-$45,800, and $50,000 looks hard to reclaim for now. Today brings US retail sales, then the ECB and Bank of England decisions on Dec 17 and the Bank of Japan plus Micron earnings on Dec 18.
+**What to watch:** BTC support is near $44,000, with resistance around $45,200-$45,800. Today brings the ECB and Bank of England decisions plus US jobless claims; the Bank of Japan decision and Micron earnings follow on Dec 18.
 
-*Source: KuCoin Crypto Daily Market Report and CryptoTimes (both Dec 16, 2026). Prices differ slightly between sites, and this is not investment advice.*
+*Source: KuCoin Crypto Daily Market Report (Dec 17, 2026), with liquidation and ETF figures from Benzinga (Dec 16). Prices differ slightly between sites, and this is not investment advice.*
