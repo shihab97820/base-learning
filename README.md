@@ -1,11 +1,11 @@
-# Crypto Update: December 17, 2026 (Thursday)
+# Crypto Update: December 19, 2026 (Saturday)
 
-**Prices:** Bitcoin is trading around $44,900 (about +0.3% on the ticker; a UTC-midnight snapshot showed roughly -0.6%). Overnight it dipped from near $45,800 to about $42,600 before bouncing back toward $45,000. Ethereum sits near $1,395 (about -0.2%; roughly -1.5% on the midnight snapshot).
+**Prices:** Bitcoin is near $46,800-$46,900, up roughly 5% over 24h, with a 24h range of about $43,850 to $47,180. Ethereum is around $1,557, up roughly 9-10%, trading between about $1,416 and $1,570. Both extended Friday's rebound after Wednesday's lows (BTC about $42,450).
 
-**Why it moved:** Fed officials keep stressing inflation risks, which pushed Treasury yields higher, and rate-hike bets are weighing on risk assets. Chip stocks led a US equity rebound that helped crypto bounce, while oil-tanker attacks in the Middle East sent Brent up more than 4% at one point. Tuesday's sell-off had already wiped out over $700M in leveraged positions (about 90% longs, per CoinGlass via Benzinga).
+**Why it moved:** No single catalyst was named in the reports. Friday's rally was helped by returning risk appetite, a tech-stock rally and a softer US dollar. Falling Bitcoin open interest pointed to short covering, and over $520M of positions were liquidated in 24 hours (shorts lost more than $350M, per Coinglass via Benzinga). One report called the rally possibly fragile, since Bitcoin ETFs kept losing assets.
 
-**ETFs & sentiment:** US spot Bitcoin ETFs saw roughly $778M of net outflows over the four sessions through Tuesday (Farside via Benzinga). Fear & Greed reads 8, still Extreme Fear (it was 6 the day before).
+**ETFs & sentiment:** US spot Bitcoin ETFs logged six straight outflow days through Thursday, about $1.15B in total (SoSoValue). Spot Ether ETFs took in $49.3M on Thursday, the biggest daily inflow this month. Sentiment was "Extreme Fear" as of Friday, with no exact index value retrieved.
 
-**What to watch:** BTC support is near $44,000, with resistance around $45,200-$45,800. Today brings the ECB and Bank of England decisions plus US jobless claims; the Bank of Japan decision and Micron earnings follow on Dec 18.
+**What to watch:** BTC support is near $45,200 and $43,800, with resistance at $46,455 and then the Dec 11 high near $47,400. ETH support is around $1,509, with resistance at $1,541 and $1,624. US PCE inflation data lands Dec 23, and the next FOMC decision is Jan 27.
 
-*Source: KuCoin Crypto Daily Market Report (Dec 17, 2026), with liquidation and ETF figures from Benzinga (Dec 16). Prices differ slightly between sites, and this is not investment advice.*
+*Source: CoinGabbar (Dec 19, 2026), with price levels from The Crypto Basic and MarketAlleys and liquidation data from Benzinga (Dec 18). Prices differ slightly between sites, and this is not investment advice.*
