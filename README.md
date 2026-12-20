@@ -1,11 +1,11 @@
-# Crypto Update: December 19, 2026 (Saturday)
+# Crypto Update: December 20, 2026 (Sunday)
 
-**Prices:** Bitcoin is near $46,800-$46,900, up roughly 5% over 24h, with a 24h range of about $43,850 to $47,180. Ethereum is around $1,557, up roughly 9-10%, trading between about $1,416 and $1,570. Both extended Friday's rebound after Wednesday's lows (BTC about $42,450).
+**Prices:** Bitcoin is trading around $46,400 on Sunday morning, slightly below Saturday's $47,300 peak. Ethereum was about $1,550-$1,565 in Saturday's reports (up roughly 9% on the day); no Sunday ETH figure was retrieved. Bitcoin's weekly low was about $42,450 on Wednesday, so it is still roughly 9% above that.
 
-**Why it moved:** No single catalyst was named in the reports. Friday's rally was helped by returning risk appetite, a tech-stock rally and a softer US dollar. Falling Bitcoin open interest pointed to short covering, and over $520M of positions were liquidated in 24 hours (shorts lost more than $350M, per Coinglass via Benzinga). One report called the rally possibly fragile, since Bitcoin ETFs kept losing assets.
+**Why it moved:** Saturday's bounce looked like short covering rather than fresh buying. Falling open interest and about $170M of Bitcoin short liquidations (over $500M across the whole market) fed it, helped by thin holiday liquidity and a firmer stock market. Sunday's pullback sits against lingering worries: the Fed's Dec 9 rate hike, year-end tax-loss selling and quantum-security headlines.
 
-**ETFs & sentiment:** US spot Bitcoin ETFs logged six straight outflow days through Thursday, about $1.15B in total (SoSoValue). Spot Ether ETFs took in $49.3M on Thursday, the biggest daily inflow this month. Sentiment was "Extreme Fear" as of Friday, with no exact index value retrieved.
+**ETFs & sentiment:** US spot Bitcoin ETFs took in a small $12.6M on Friday, ending a run of outflows worth about $1.15B. The Fear & Greed Index read 12 on Saturday, still "Extreme Fear" but out of single digits.
 
-**What to watch:** BTC support is near $45,200 and $43,800, with resistance at $46,455 and then the Dec 11 high near $47,400. ETH support is around $1,509, with resistance at $1,541 and $1,624. US PCE inflation data lands Dec 23, and the next FOMC decision is Jan 27.
+**What to watch:** Bitcoin resistance is near $47,000-$48,000 (then the Dec 13 high around $48,700), with support around $43,750, $42,450 and the $40,000 round number. Watch the Bank of Japan hike taking effect Dec 21, Christmas options expiry, and whether ETF flows stay positive.
 
-*Source: CoinGabbar (Dec 19, 2026), with price levels from The Crypto Basic and MarketAlleys and liquidation data from Benzinga (Dec 18). Prices differ slightly between sites, and this is not investment advice.*
+*Source: Sunday Guardian Live Bitcoin price report (Dec 20, 2026), with Saturday figures from Bitcoin.com News and crypto.news (Dec 19). Prices differ slightly between sites, and this is not investment advice.*
