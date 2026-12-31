@@ -1,0 +1,37 @@
+name: Daily Base learning note
+
+# Runs every day at 04:09 UTC, which is 10:09 in the morning in
+# Asia/Dhaka (UTC+6), so each day gets one learning note on its own.
+on:
+  schedule:
+    - cron: "9 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-base-note
+  cancel-in-progress: false
+
+jobs:
+  push-note:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Write today's note
+        run: python3 .github/scripts/daily_note.py
+
+      - name: Commit and push if there is a new note
+        run: |
+          if [ -z "$(git status --porcelain -- notes)" ]; then
+            echo "Today's note already exists, nothing to push."
+            exit 0
+          fi
+          git config user.name "shihab97820"
+          git config user.email "shihab978020@gmail.com"
+          git add notes
+          git commit -m "Daily Base learning note: $(TZ=Asia/Dhaka date +'%B %-d, %Y')"
+          git push
