@@ -4,7 +4,7 @@
 # Keep this whole folder together (pendrive is fine) and run
 # "Start Helper.bat" on any Windows PC.
 
-$HelperVersion = "1.1.0"
+$HelperVersion = "1.1.1"
 $UpdateBase = "https://raw.githubusercontent.com/shihab97820/base-learning/main/pc-helper"
 
 $ErrorActionPreference = "Continue"
@@ -47,6 +47,17 @@ if (-not $DownloadFolder) { $DownloadFolder = Join-Path $env:USERPROFILE "Downlo
 New-Item -ItemType Directory -Force -Path $DownloadFolder | Out-Null
 
 $YtDlp = Join-Path $Here "yt-dlp.exe"
+
+if (-not (Test-Path $YtDlp)) {
+    Write-Host "yt-dlp.exe missing, downloading it..."
+    try {
+        Invoke-WebRequest -UseBasicParsing -TimeoutSec 300 `
+            -Uri "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe" `
+            -OutFile $YtDlp
+    } catch {
+        Write-Host "Could not download yt-dlp.exe: $($_.Exception.Message)"
+    }
+}
 $DoneFile = Join-Path $Here "done.txt"
 if (-not (Test-Path $DoneFile)) { New-Item -ItemType File -Path $DoneFile | Out-Null }
 $Done = @(Get-Content $DoneFile)
