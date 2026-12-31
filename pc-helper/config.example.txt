@@ -1,4 +1,0 @@
-# Copy this file to config.txt and fill in your own values.
-topic=
-key=
-folder=
